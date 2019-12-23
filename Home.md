@@ -1,5 +1,17 @@
 # 界面预览：
 ## Linux KDE
+**NEW**
+
+![Screenshot_20191223_204341.png](https://i.loli.net/2019/12/23/fme6dtly9ionHOG.png)
+![Screenshot_20191223_204332.png](https://i.loli.net/2019/12/23/Gbyo4BOCtWQV6JU.png)
+![recode-ScreenShot-01.png](https://i.loli.net/2019/12/23/9BbJujS72C5sAy4.png)
+![recode-ScreenShot-03.png](https://i.loli.net/2019/12/23/GL5ryUfeE9sHQzh.png)
+![Screenshot_20191223_204354.png](https://i.loli.net/2019/12/23/iRHOy328AzKj4CY.png)
+![Screenshot_20191223_204458.png](https://i.loli.net/2019/12/23/yaiCMP7AZIqwKvJ.png)
+![recode-ScreenShot-02.png](https://i.loli.net/2019/12/23/3HzSfBUnx1D8ZqK.png)
+![Screenshot_20191223_204410.png](https://i.loli.net/2019/12/23/yhCx1TnNuqmRDiA.png)
+
+**OLD**
 ![Screenshot_20191219_121006.png](https://i.loli.net/2019/12/19/y6oe4TEpWfJ5Akx.png)
 ![Screenshot_20191219_120739.png](https://i.loli.net/2019/12/19/q5MdfDQvkztXrem.png)
 ![Screenshot_20191219_120636.png](https://i.loli.net/2019/12/19/yCZIDv5q8TLJs7u.png)
