@@ -1,38 +1,18 @@
-# 界面预览：
-## Linux KDE
-**NEW**
+# 使用说明
+1. 无需账号，即可使用链接提取与下载功能；
+2. 首次登录后，下次打开软件会自动登录(可能会因为网络原因，登录耗时较长二迟迟没有显示软件界面，后续会加入异步登录)；
+3. 如果提示登录成功，但是没有显示文件，可能需要手动重新登录以下；
+4. 单个文件下载是单线程的，对于批量下载，同时下载文件数为3，后续会开放设置；
+5. 目前文件上传功能是阻塞型的，也就是上传文件时啥都不能干，除非上传完成，目前下载已经是异步的了；
+6. 如果需要上传大于100MB文件：对于 windows 用户，直接从源码运行，需要自己下载 [rar.exe](https://www.lanzous.com/i8m39mj
+) 放置软件根目录，非windows用户需要确保 `rar` 的安装路径是 `/usr/bin/rar`，后续会开放设置；
+7. 回收站目前还没有完成，敬请期待。
 
-![Screenshot_20191223_204341.png](https://i.loli.net/2019/12/23/fme6dtly9ionHOG.png)
-![Screenshot_20191223_204332.png](https://i.loli.net/2019/12/23/Gbyo4BOCtWQV6JU.png)
-![recode-ScreenShot-01.png](https://i.loli.net/2019/12/23/9BbJujS72C5sAy4.png)
-![recode-ScreenShot-03.png](https://i.loli.net/2019/12/23/GL5ryUfeE9sHQzh.png)
-![Screenshot_20191223_204354.png](https://i.loli.net/2019/12/23/iRHOy328AzKj4CY.png)
-![Screenshot_20191223_204458.png](https://i.loli.net/2019/12/23/yaiCMP7AZIqwKvJ.png)
-![recode-ScreenShot-02.png](https://i.loli.net/2019/12/23/3HzSfBUnx1D8ZqK.png)
-![Screenshot_20191223_204410.png](https://i.loli.net/2019/12/23/yhCx1TnNuqmRDiA.png)
+# 常见问题
+- [上传文件 错误7071](https://github.com/rachpt/lanzou-gui/issues/1)
 
-## Windows 10
+- [无法登录，有滑动验证](https://github.com/zaxtyson/LanZouCloud-API/pull/2#issuecomment-569181530)
 
-![TIM截图20200111002623.png](https://i.loli.net/2020/01/11/tgF913X675MWAVd.png)
-![TIM截图20200111002745.png](https://i.loli.net/2020/01/11/WXcOBQ5CZNrLVyH.png)
-![TIM截图20200111002856.png](https://i.loli.net/2020/01/11/jDAFLOX8b3QTIrZ.png)
-![TIM截图20200111002603.png](https://i.loli.net/2020/01/11/9PrXK7p2EghGzDv.png)
-![TIM截图20200111002734.png](https://i.loli.net/2020/01/11/EiqauWRyK9Dmpt1.png)
-![TIM截图20200111002828.png](https://i.loli.net/2020/01/11/dmKEt3a4p9MOb5B.png)
-![TIM截图20200111002710.png](https://i.loli.net/2020/01/11/WFDBK5jGpZ2h9QH.png)
+# Pyinstaller 打包
 
-**OLD**
-![Screenshot_20191219_121006.png](https://i.loli.net/2019/12/19/y6oe4TEpWfJ5Akx.png)
-![Screenshot_20191219_120739.png](https://i.loli.net/2019/12/19/q5MdfDQvkztXrem.png)
-![Screenshot_20191219_120636.png](https://i.loli.net/2019/12/19/yCZIDv5q8TLJs7u.png)
-![Screenshot_20191219_120654.png](https://i.loli.net/2019/12/19/JAuRkZC4MLlYohW.png)
-![Screenshot_20191219_120603.png](https://i.loli.net/2019/12/19/dD3oCZlkXFbrpmU.png)
-![Screenshot_20191219_120726.png](https://i.loli.net/2019/12/19/nWBw9iqrTENulZJ.png)
-
-## Windows 10
-
-![TIM截图20191219125158.png](https://i.loli.net/2019/12/19/RJ9BWtnGcrSvyYm.png)
-![TIM截图20191219125237.png](https://i.loli.net/2019/12/19/pH3ylV8jOqGUc5I.png)
-![TIM截图20191219125306.png](https://i.loli.net/2019/12/19/vfgacAYuWF2st3R.png)
-![TIM截图20191219125331.png](https://i.loli.net/2019/12/19/PaS7y1kLKpzsBRU.png)
-
+- 如果加入参数 `-w`，也就是抑制控制台，因为 上传大文件会使用 rar.exe 而弹出黑窗。
