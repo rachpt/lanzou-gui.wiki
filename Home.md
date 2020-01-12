@@ -15,4 +15,13 @@
 
 # Pyinstaller 打包
 
+使用 [Pyinstaller](https://github.com/pyinstaller/pyinstaller) 打包应用命令：
+```sh
+python.exe "D:\pyinstaller\pyinstaller.py" -F -w -i ".\lanzou-gui\application_icon.ico" --version-file ".\lanzou-gui\pyinstaller_version_info.txt" .\lanzou-gui\main.py
+```
+_注意使用最新的`develop`分支的 pyinstaller。_
+
+生成的 exe 文件在 `dist` 文件夹，注意复制源文件夹的 `icon`、`background.png`、[rar.exe](https://www.lanzous.com/i8m39mj
+) 到同级文件夹。
+
 - 如果加入参数 `-w`，也就是抑制控制台，因为 上传大文件会使用 rar.exe 而弹出黑窗。
