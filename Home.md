@@ -19,7 +19,7 @@
 ```sh
 python.exe "D:\pyinstaller\pyinstaller.py" -F -w -i ".\lanzou-gui\application_icon.ico" --version-file ".\lanzou-gui\pyinstaller_version_info.txt" .\lanzou-gui\main.py
 ```
-_注意使用最新的`develop`分支的 pyinstaller。_
+_注意使用最新的`develop`分支的 pyinstaller，别用 pip 里面的版本。_
 
 生成的 exe 文件在 `dist` 文件夹，注意复制源文件夹的 `icon`、`background.png`、[rar.exe](https://www.lanzous.com/i8m39mj
 ) 到同级文件夹。
