@@ -1,19 +1,19 @@
 # 使用说明
 1. 无需账号，即可使用链接提取与下载功能；
-2. 首次登录后，下次打开软件会自动登录(已经实现异步登录 :zap:)，对了登录信息直接使用二进制存储在 `config.pkl` 文件中；
+2. 首次登录后，下次打开软件会自动登录(已经实现异步登录 :zap:)，对了登录信息直接使用二进制存储在 `config.pkl` 文件中(v0.0.8与以前的版本不兼容！)；
 3. 如果提示登录成功，但是没有显示文件，可能需要手动重新登录以下；
-4. 单个文件下载是单线程的，对于批量下载，同时下载文件数为3，文件夹与文件一样在一个线程里面下载，后续会跟进 API 升级；
+4. 单个文件下载是单线程的，对于批量下载，默认同时下载文件数为3，文件夹与文件一样在一个线程里面下载；
 5. 目前文件上传功能只能通过窗口对话框选择文件，不能拖拽文件，和下载一样只有一个较简单的状态栏提示状态，后期会跟进 API 做一个独立的管理界面；
 6. 如果需要上传大于100MB文件：对于 windows 用户，直接从源码运行，需要自己下载 [rar.exe](https://www.lanzous.com/i8m39mj
-) 放置软件根目录，非windows用户需要确保 `rar` 的安装路径是 `/usr/bin/rar`，后续会开放设置；
+) 放置软件根目录，非windows用户需要确保 `rar` 的安装路径是 `/usr/bin/rar`，或者自己设置rar的路径；
 7. 回收站目前还没有完成，敬请期待。
-
+8. 界面预览 https://gitee.com/rachpt/lanzou-gui/wikis/Linux-KDE-Interface-Preview
 # 常见问题
 - [上传文件 错误7071](https://github.com/rachpt/lanzou-gui/issues/1)
 
-- [无法登录，有滑动验证](https://github.com/zaxtyson/LanZouCloud-API/pull/2#issuecomment-569181530)
+- [无法登录，有滑动验证](https://github.com/zaxtyson/LanZouCloud-API/pull/2#issuecomment-569181530)，请使用Cookie登录
 
-- 如果在使用过程中网络发生中断等错误会导致程序闪退，因为 API 近期会升级有较大改动，这里就先这样。
+- [s]如果在使用过程中网络发生中断等错误会导致程序闪退，因为 API 近期会升级有较大改动，这里就先这样[/s]，现在应该不会了。
 
 # Pyinstaller 打包
 
