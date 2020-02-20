@@ -1,5 +1,18 @@
-# 以下是 Linux KDE 环境的界面预览图：
-
+# 以下是 Linux KDE 环境的界面预览图(v0.0.8)：
+![3eMEb6.png](https://s2.ax1x.com/2020/02/20/3eMEb6.png)
+![3eKfDP.png](https://s2.ax1x.com/2020/02/20/3eKfDP.png)
+![3eKhHf.png](https://s2.ax1x.com/2020/02/20/3eKhHf.png)
+![3eKOuq.png](https://s2.ax1x.com/2020/02/20/3eKOuq.png)
+![3eK5E8.png](https://s2.ax1x.com/2020/02/20/3eK5E8.png)
+![3eKo4g.png](https://s2.ax1x.com/2020/02/20/3eKo4g.png)
+![3eMivR.png](https://s2.ax1x.com/2020/02/20/3eMivR.png)
+![3eM1KI.png](https://s2.ax1x.com/2020/02/20/3eM1KI.png)
+![3eM3rt.png](https://s2.ax1x.com/2020/02/20/3eM3rt.png)
+![3eMM2d.png](https://s2.ax1x.com/2020/02/20/3eMM2d.png)
+![3eMJVf.png](https://s2.ax1x.com/2020/02/20/3eMJVf.png)
+![3eM8qP.png](https://s2.ax1x.com/2020/02/20/3eM8qP.png)
+![3eM2iF.png](https://s2.ax1x.com/2020/02/20/3eM2iF.png)
+# 旧版(v0.0.5)
 ![登录界面](https://i.loli.net/2020/01/12/9hqtmuHMUWwF7xN.png)
 ![提取界面](https://i.loli.net/2020/01/12/b4gFeHkY1dtzlQP.png)
 ![提取分享链接-提示](https://i.loli.net/2020/01/12/XsYr9PRJB6NGHAT.png)
