@@ -9,7 +9,7 @@
 7. 回收站目前还没有完成，敬请期待。
 8. 界面预览 https://gitee.com/rachpt/lanzou-gui/wikis/Linux-KDE-Interface-Preview
 # 常见问题
-- [上传文件 错误7071](https://github.com/rachpt/lanzou-gui/issues/1)
+- [上传文件 错误7071](https://github.com/rachpt/lanzou-gui/issues/1)，分卷后缀被lanzou拉黑，自己修改成其他标识符
 
 - [无法登录，有滑动验证](https://github.com/zaxtyson/LanZouCloud-API/pull/2#issuecomment-569181530)，请使用Cookie登录
 
