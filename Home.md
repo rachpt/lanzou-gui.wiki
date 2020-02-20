@@ -13,7 +13,7 @@
 
 - [无法登录，有滑动验证](https://github.com/zaxtyson/LanZouCloud-API/pull/2#issuecomment-569181530)，请使用Cookie登录
 
-- [s]如果在使用过程中网络发生中断等错误会导致程序闪退，因为 API 近期会升级有较大改动，这里就先这样[/s]，现在应该不会了。
+- ~~如果在使用过程中网络发生中断等错误会导致程序闪退，因为 API 近期会升级有较大改动，这里就先这样~~，现在应该不会了。
 
 # Pyinstaller 打包
 
