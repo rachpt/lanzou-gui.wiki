@@ -5,7 +5,7 @@
 4. 单个文件下载是单线程的，对于批量下载，默认同时下载文件数为3，文件夹与文件一样在一个线程里面下载；
 5. 目前文件上传功能只能通过窗口对话框选择文件，不能拖拽文件，和下载一样只有一个较简单的状态栏提示状态，后期会跟进 API 做一个独立的管理界面；
 6. 如果需要上传大于100MB文件：对于 windows 用户，直接从源码运行，需要自己下载 [rar.exe](https://www.lanzous.com/i8m39mj
-) 放置软件根目录，非windows用户需要确保 `rar` 的安装路径是 `/usr/bin/rar`，或者自己设置rar的路径；
+) 放置软件根目录，非windows用户需要确保 `rar` 的安装路径是 `/usr/bin/rar`，或者自己设置rar的路径(v0.0.9 不需要)；
 7. 回收站目前还没有完成，敬请期待。
 8. 界面预览 https://gitee.com/rachpt/lanzou-gui/wikis/Linux-KDE-Interface-Preview
 # 常见问题
