@@ -8,7 +8,8 @@
 ) 放置软件根目录，非windows用户需要确保 `rar` 的安装路径是 `/usr/bin/rar`，或者自己设置rar的路径(v0.0.9 及以后不需要)；
 7. 回收站已经完成(v0.1.0)，支持批量删除与还原；
 8. 软件关闭到系统托盘需要自行设置开启，默认未开启；
-9. 界面预览 https://gitee.com/rachpt/lanzou-gui/wikis/Linux-KDE-Interface-Preview
+9. 用户文件界面、回收站可以使用 `F5` 快速刷新，其他快捷键软件界面；
+10. 界面预览 https://gitee.com/rachpt/lanzou-gui/wikis/Linux-KDE-Interface-Preview
 # 常见问题
 - [上传文件 错误7071](https://github.com/rachpt/lanzou-gui/issues/1)，分卷后缀被lanzou拉黑，自己修改成其他标识符
 
