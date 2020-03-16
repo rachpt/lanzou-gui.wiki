@@ -6,8 +6,9 @@
 5. 文件上传功能除了通过窗口对话框选择文件，还可以直接拖拽文件到软件界面。和下载一样只有一个较简单的状态栏提示状态，后期会做一个独立的任务管理界面；
 6. 如果需要上传大于100MB文件：对于 windows 用户，直接从源码运行，需要自己下载 [rar.exe](https://www.lanzous.com/i8m39mj
 ) 放置软件根目录，非windows用户需要确保 `rar` 的安装路径是 `/usr/bin/rar`，或者自己设置rar的路径(v0.0.9 及以后不需要)；
-7. 回收站已经完成(v0.1.0)，支持批量删除与还原。
-8. 界面预览 https://gitee.com/rachpt/lanzou-gui/wikis/Linux-KDE-Interface-Preview
+7. 回收站已经完成(v0.1.0)，支持批量删除与还原；
+8. 软件关闭到系统托盘需要自行设置开启，默认未开启；
+9. 界面预览 https://gitee.com/rachpt/lanzou-gui/wikis/Linux-KDE-Interface-Preview
 # 常见问题
 - [上传文件 错误7071](https://github.com/rachpt/lanzou-gui/issues/1)，分卷后缀被lanzou拉黑，自己修改成其他标识符
 
