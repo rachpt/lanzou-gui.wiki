@@ -11,6 +11,7 @@
 9. 用户文件界面、回收站可以使用 `F5` 键快速刷新，其他快捷键见软件界面；
 10. 软件启动后，会后台检查是否有新版本，有则会提示，也可以在关于界面手动点击版本号，检测更新；
 11. 界面预览 https://gitee.com/rachpt/lanzou-gui/wikis/Linux-KDE-Interface-Preview
+12. 开发功能与进度：https://github.com/rachpt/lanzou-gui/projects/1
 # 常见问题
 - [上传文件 错误7071](https://github.com/rachpt/lanzou-gui/issues/1)，分卷后缀被lanzou拉黑，自己修改成其他标识符
 
