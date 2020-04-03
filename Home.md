@@ -28,7 +28,6 @@ python.exe "D:\pyinstaller\pyinstaller.py" -Fw --hidden-import=PyQt5.sip -i ".\l
 ```
 _注意使用最新的`develop`分支的 pyinstaller，别用 pip 里面的版本。_
 
-生成的 exe 文件在 `dist` 文件夹，注意复制源文件夹的 `icon`、`background.png`、[rar.exe](https://www.lanzous.com/i8m39mj
-) 到同级文件夹。
+生成的 exe 文件在 `dist` 文件夹。
 
 - `-F` 表示生成单文件版，`去掉 F`表示打包文件夹版本，推荐文件夹版本，启动速度更快。
