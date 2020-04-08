@@ -12,6 +12,9 @@
 10. 软件启动后，会后台检查是否有新版本，有则会提示，也可以在关于界面手动点击版本号，检测更新；
 11. 界面预览 https://gitee.com/rachpt/lanzou-gui/wikis/Linux-KDE-Interface-Preview
 12. 开发功能与进度：https://github.com/rachpt/lanzou-gui/projects/1
+
+**上面有些条目已经变了，我也懒得更新了，自己探索吧先**🤷‍♂️
+
 # 常见问题
 - [上传文件 错误7071](https://github.com/rachpt/lanzou-gui/issues/1)，分卷后缀被lanzou拉黑，自己修改成其他标识符
 
@@ -23,7 +26,7 @@
 
 使用 [Pyinstaller](https://github.com/pyinstaller/pyinstaller) 打包应用命令：
 ```sh
-python.exe "D:\pyinstaller\pyinstaller.py" -Fw --hidden-import=PyQt5.sip -i ".\lanzou-gui\application_icon.ico" --version-file ".\lanzou-gui\pyinstaller_version_info.txt" .\lanzou-gui\main.py
+python.exe "D:\pyinstaller\pyinstaller.py" -w --hidden-import=PyQt5.sip -i ".\lanzou-gui\application_icon.ico" --version-file ".\lanzou-gui\pyinstaller_version_info.txt" .\lanzou-gui\main.py
 
 ```
 _注意使用最新的`develop`分支的 pyinstaller，别用 pip 里面的版本。_
