@@ -51,7 +51,7 @@ A：参考 [wiki/快捷键](https://github.com/rachpt/lanzou-gui/wiki/%E5%BF%AB%
 
 # [Pyinstaller](https://github.com/pyinstaller/pyinstaller) 打包
 
-可以选择将 PyQtWebEngine 支持的登录辅助程序打包在一起（软件文件夹尺寸 > 200MB），或者是精简版（登录辅助程序外置，release踢狗的就是这种版本）。
+可以选择将 PyQtWebEngine 支持的登录辅助程序打包在一起（软件文件夹尺寸 > 200MB），或者是精简版（登录辅助程序外置，release打包的就是这种版本）。
 
 ## 全量版
 软件大小可能大于 200MB，压缩后也有100MB左右，PyQtWebEngine很占空间，作用仅仅是获取登录cookie。  
